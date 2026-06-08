@@ -1,0 +1,19 @@
+{
+  "name": "shopify-ai-dev-workflow",
+  "version": "0.1.0",
+  "description": "Shopify AI Agentic Development Workflow",
+  "main": "index.js",
+  "bin": {
+    "shopify-agent": "./bin/cli.js"
+  },
+  "type": "module",
+  "keywords": [
+    "shopify",
+    "ai",
+    "codex",
+    "github",
+    "workflow"
+  ],
+  "author": "Sushil Yadav",
+  "license": "MIT"
+}
